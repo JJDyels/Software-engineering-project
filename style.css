@@ -277,6 +277,16 @@ button:hover {
     color: white;
 }
 
+/* Center Google calendars */
+.card iframe {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: 600px;
+    margin: 0 auto;
+    border: 0;
+}
+
 
 /* Footer */
 .site-footer {
