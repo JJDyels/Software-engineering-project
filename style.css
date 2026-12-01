@@ -342,3 +342,19 @@ button:hover {
     }
 }
 
+/* Opening Hours */
+.opening-hours {
+    margin-top: 15px;
+    padding: 12px 15px;
+    background-color: #f2f2f2;
+    border-radius: 8px;
+}
+
+.opening-hours h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.opening-hours p {
+    margin-bottom: 0;
+}
