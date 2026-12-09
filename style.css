@@ -549,6 +549,100 @@ button:hover {
         padding: 10px;
     }
 }
+/* Login and Registration Section */
+
+.header-auth {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    gap: 8px;
+    margin-left: auto;
+}
+
+/* Username and password fields */
+
+.auth-inputs {
+    display: flex;
+    gap: 8px;
+}
+
+.auth-inputs input {
+    width: 120px;
+    height: 32px;
+    padding: 8px;
+    background-color: #ffffff;
+    color: #252525;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+/* Login and Register buttons */
+
+.auth-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.auth-buttons button {
+    flex: 1;
+    padding: 8px 12px;
+    background-color: #ffcc00;
+    color: #252525;
+    border: 1px solid #ffcc00;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.auth-buttons button:hover {
+    background-color: #e6b800;
+}
+
+/* Keyboard accessibility */
+
+.auth-inputs input:focus-visible,
+.auth-buttons button:focus-visible {
+    outline: 2px solid #ffcc00;
+    outline-offset: 3px;
+}
+
+/* Tablet responsiveness */
+
+@media (min-width: 769px) and (max-width: 1000px) {
+
+    .site-header:has(.header-auth) .header-container {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+
+    .header-auth {
+        width: 100%;
+        max-width: 320px;
+        margin: 10px auto;
+    }
+
+    .auth-inputs input {
+        flex: 1;
+        width: 0;
+        min-width: 0;
+        min-height: 44px;
+        font-size: 16px;
+    }
+
+    .auth-buttons button {
+        min-height: 44px;
+        font-size: 16px;
+    }
+}
+
+/* End of Login and Registration Section */
 
 /* End of VER-120 */
 
