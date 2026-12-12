@@ -25,7 +25,7 @@ body {
     padding: 15px 25px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-start;
     gap: 30px;
 }
 
@@ -141,6 +141,7 @@ body {
 .carousel-section {
     margin-bottom: 60px;
 }
+
 .carousel-section p {
     margin-bottom: 20px;
 }
@@ -663,4 +664,3 @@ button:hover {
 /* End of Login and Registration Section */
 
 /* End of VER-120 */
-
